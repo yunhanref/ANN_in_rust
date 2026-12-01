@@ -2,7 +2,7 @@
 
 OOP-Brain is a robust, from-scratch feedforward neural network and matrix computation engine engineered in memory-safe Rust with an integrated graphical user interface (`eframe`/`egui`).
 
-<img alt="ann_rust" src="ann_rust.gif" />
+<img alt="ann_rust" src="ann_rust.avif" />
 
 ## Features
 

@@ -1,6 +1,7 @@
-# OOP-Brain: Rust GUI & ANN Edition
+# Artificial Neural Network: Rewritten Rust
 
-OOP-Brain is a robust, from-scratch feedforward neural network and matrix computation engine engineered in memory-safe Rust with an integrated graphical user interface (`eframe`/`egui`).
+This project is a remake of [ANN library with no dependencies in C++](https://github.com/yunhanref/SCHOOL-PROJECT-cpp-artificial-neural-network).
+From-scratch feedforward neural network and matrix computation engine engineered in memory-safe Rust with an integrated graphical user interface (`eframe`/`egui`).
 
 <img alt="ann_rust" src="ann_rust.avif" />
 
